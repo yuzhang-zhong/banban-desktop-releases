@@ -250,3 +250,14 @@ The cover and presentation images use real characters and props; see the version
 ---
 
 <p align="center"><sub>You do not have to keep her busy. One more cat at the edge of your desk can simply mean a little more everyday company.</sub></p>
+
+## Related Projects
+
+Part of the open-source creative apps & interactive experiences portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — *FriesCraft*: Zero-build Three.js + cannon-es 3D physics French fries stacking browser game.
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — Interactive 120-chapter Next.js + D3 emotional landscape for *Dream of the Red Chamber*.
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — *Passage of Meaning (词渡)*: Interactive corpus-backed atlas of Chinese word histories.
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.

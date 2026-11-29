@@ -220,3 +220,14 @@ flowchart TD
 ---
 
 <p align="center"><sub>不用一直陪她做什么。桌边多一只猫，也可以只是多一点日常。</sub></p>
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源创意桌面与交互应用系列：
+
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — 薯条建筑师：零构建 Three.js + cannon-es 3D 物理薯条搭塔网页游戏。
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — 《红楼梦》120 回大观园情绪热力地图与 D3 人物关系图谱。
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — 词渡：沿着真实带年份历史语料观看汉语词义百年演变的交互图谱。
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — 按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。
