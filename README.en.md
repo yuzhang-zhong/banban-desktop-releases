@@ -15,8 +15,8 @@
 
 <p align="center">
 <strong>Make a little room on your desktop. Banban would like to move in.</strong><br>
-A pixel-art calico cat desktop pet and virtual screenmate who walks along the bottom of your screen, climbs window borders, gets sleepy, plays with interactive yarn and feather-wand toys, and has a mind of her own.<br>
-Most of the time, she goes about her day. Now and then, a little everyday story finds her, and she invites you to choose what happens next.
+A pixel-art calico cat desktop pet who walks along the bottom of your screen, climbs window borders, gets sleepy, plays with yarn and feather wands, and keeps a mind of her own.<br>
+Most of the time she goes about her day; now and then, a small everyday story finds her and invites you to choose what happens next.
 </p>
 
 <p align="center">
@@ -39,11 +39,11 @@ Most of the time, she goes about her day. Now and then, a little everyday story 
   <a href="#文档与反馈">Guides and feedback</a>
 </p>
 
-> **Quick answer:** Unlike noisy Shimeji or Desktop Goose pets that clutter your taskbar and block clicks, **Pixel Banban** (*像素斑斑*) is a cozy Windows 10/11 (x64) transparent pixel-art calico cat desktop pet with zero taskbar entry, a one-click quiet continuous sleep mode for deep work, optional window-edge climbing, 7 gesture toys (yarn, feather wand, snuffle mat, bell, etc.), and local-only episodic stories.
+> **Quick answer:** Unlike noisy Shimeji or Desktop Goose pets that block clicks and clutter your taskbar, **Pixel Banban** (*像素斑斑*) is a quiet Windows 10/11 (x64) transparent calico cat desktop pet with no taskbar entry, a one-click continuous sleep mode for focus time, optional window-edge climbing, 7 gesture-based toys (yarn, feather wand, snuffle mat, bell, and more), and local-only episodic stories.
 
-This is Pixel Banban's **download and product documentation repository**, with Windows installers, update metadata, user guides, and presentation media. The application's source code and users' save data are not stored here.
+This repository hosts Pixel Banban's **Windows installers, update metadata, guides, and preview media**. The app source code and personal save files live elsewhere.
 
-Menu names below retain the app's Chinese labels, with English explanations in parentheses.
+Menu labels below keep the app's Chinese names with English translations in parentheses.
 
 ---
 
@@ -54,18 +54,18 @@ Menu names below retain the app's Chinese labels, with English explanations in p
 | Download | Details |
 | --- | --- |
 | **[Download Banban-Setup-0.7.42.exe](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/download/v0.7.42/Banban-Setup-0.7.42.exe)** | Windows 10 / 11 · x64 (64-bit) installer |
-| [Latest release](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest) | Find newer versions, installation assets, and their release notes |
-| [What's new in 0.7.42](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/tag/v0.7.42) · [All releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) | Read this version's fixes and the release history |
+| [Latest release](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest) | Newer installers, release assets, and notes |
+| [What's new in 0.7.42](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/tag/v0.7.42) · [All releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) | Changelog and past versions |
 
 <a id="三步把斑斑接到桌面"></a>
 
 ### Bring Banban home in three steps
 
-1. **Download.** Choose the `.exe` installer above, or find `Banban-Setup-版本.exe` among the assets on the latest release page (版本 stands for the version number). `.blockmap` and `latest.yml` are for automatic updates; you do not need to open them yourself. The “Source code” archives that GitHub provides automatically are not desktop pet installers either.
-2. **Install.** Follow the setup wizard to choose a location and launch Banban. The installer supports Windows 10 / 11 on x64 systems. There are currently no official macOS, Linux, or mobile installation packages.
-3. **Meet her.** Right-click Banban and open “陪她玩” (Play with her) or “小设置” (Small settings). If you cannot find her, click her icon in the system tray, or choose “回到角落” (Return to the corner) in “小设置” (Small settings). The tray icon may be tucked away in Windows' hidden icons area.
+1. **Download.** Grab the `.exe` installer above, or look for `Banban-Setup-版本.exe` under assets on the latest release page (`版本` is the version number). `.blockmap` and `latest.yml` are strictly for auto-updates, and GitHub's auto-generated "Source code" zips are not installers.
+2. **Install.** Run the setup wizard and launch Banban. Supports Windows 10 / 11 on x64; there are no official macOS, Linux, or mobile packages yet.
+3. **Meet her.** Right-click Banban to open "陪她玩" (Play with her) or "小设置" (Small settings). If she wanders out of sight, click her system-tray icon (check the hidden-icons overflow if needed) or pick "回到角落" (Return to the corner) in "小设置".
 
-> **Before installing:** The installer does not yet have a Windows code-signing certificate. SmartScreen may display “Windows 已保护你的电脑” (Windows protected your PC). First verify that the file came from an official Release in this repository, then follow the system prompts and decide whether to run it. You do not need to turn off security software. Automatic updates do not mean the installer has a Windows code signature.
+> **Before installing:** The installer does not have a Windows code-signing certificate yet, so SmartScreen may show "Windows 已保护你的电脑" (Windows protected your PC). Confirm the file came from an official Release in this repo before choosing to run it; leave your antivirus on. Auto-updates do not imply Windows code signing.
 
 <a id="第一次见面先试这几个动作"></a>
 
@@ -73,11 +73,11 @@ Menu names below retain the app's Chinese labels, with English explanations in p
 
 | What you want to do | Where to start |
 | --- | --- |
-| Move Banban / give her a pat | Drag her body; tap her head. Mind how quickly you move her when she is asleep. |
-| Play with a toy | Right-click → 陪她玩 (Play with her), then interact with the object that appears at the desktop's edge. |
-| Let her rest or keep you quiet company | Right-click → 小睡一会儿 (Nap for a while). For continuous sleep, right-click the tray icon and enable it there. |
-| End continuous sleep | Right-click Banban → **关闭持续睡觉** (Turn off continuous sleep) to return to her daily routine. |
-| Change her size or the story interval | Right-click → 小设置 (Small settings) → 大小 / 剧情节奏 (Size / Story pace). |
+| Move Banban / give her a pat | Drag her body or tap her head. Move slowly if she is asleep. |
+| Play with a toy | Right-click → 陪她玩 (Play with her), then handle the toy that appears at the desktop edge. |
+| Let her rest or stay quiet | Right-click → 小睡一会儿 (Nap for a while). For continuous sleep, enable it from the tray icon's right-click menu. |
+| End continuous sleep | Right-click Banban → **关闭持续睡觉** (Turn off continuous sleep) to resume her routine. |
+| Change size or story pace | Right-click → 小设置 (Small settings) → 大小 / 剧情节奏 (Size / Story pace). |
 | Read memories and endings | Double-click her body, or right-click → 小设置 (Small settings) → 口袋回忆册 (Pocket memory book). |
 | Quit | Right-click → 退出斑斑 (Quit Banban). |
 
@@ -89,20 +89,20 @@ Menu names below retain the app's Chinese labels, with English explanations in p
 
 ### A little cat with a life of her own
 
-Banban walks along the bottom edge of your desktop, stops to look around or groom herself, then finds somewhere to doze. You can gently move her aside, or bring out a toy and see whether she feels like playing today. Small bubbles stay close beside her; when there is no story, she does not keep a big window open.
+Banban strolls along the bottom of your screen, pauses to look around or groom herself, and curls up for a nap. Move her aside whenever you need the space, or pull out a toy to see if she feels like playing. Small thought bubbles stay right beside her, with no big window hanging open between stories.
 
 <p align="center"><img src="media/daily-motion.gif" alt="Actual running demo: Banban moves from her everyday actions into a walk along the desktop's edge." width="720"></p>
 
 | Company at your own pace | A cat's little moods | Stories that take their time |
 | --- | --- | --- |
-| A transparent desktop pet whose main window stays out of the taskbar; menus sit beside her. | She may notice, hesitate, give chase, or only glance over. | New encounters are 3 hours apart by default, with 1 hour and 30 minutes also available. |
-| Let her sleep continuously when you need to work in peace. | Energy, sleepiness, closeness, and recent interactions affect her reactions. | Put a story away and return to it later. Memories stay on this computer. |
+| Transparent pet with no taskbar button; menus open beside her. | She may watch, hesitate, give chase, or only glance over. | New encounters arrive every 3 hours by default, adjustable to 1 hour or 30 minutes. |
+| Turn on continuous sleep whenever you need quiet focus. | Energy, sleepiness, closeness, and recent play shape her mood. | Tuck a story away and pick it up later; memories stay on your PC. |
 
 <p align="center"><img src="media/sprite-gallery.png" alt="Actual 0.7.38 character assets: calico Banban walking, watching, stretching, grooming, playing, and sleeping." width="100%"></p>
 
-> The GIFs and story screenshots come from an isolated demo, with no personal desktop or save data. The cover, pose gallery, and toy guide are arranged using real game assets; the asset version marked in the images is **0.7.38**. See the [release history](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) for current behavior and fixes. The backgrounds and explanatory text are not part of the desktop pet's interface.
+> The GIFs and story frames come from an isolated demo with no personal desktop or save files. Cover, sprite gallery, and toy guide use real **0.7.38** assets; check the [release history](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) for newer fixes. The showcase backgrounds and callout labels are not part of the app.
 
-**Window edges can be little adventures too.** Enable “小设置 → 爬前台窗口边” (Small settings → Climb foreground window edges), and she may approach and climb the edges of a suitable foreground window. Position, timing, and a safe landing all matter; not every application or edge can be climbed. This toggle can turn off foreground-window climbing. Her little adventures along the two sides of the monitor are a separate part of her daily routine.
+**Window edges can be little adventures too.** Turn on "小设置 → 爬前台窗口边" (Small settings → Climb foreground window edges) and she may walk over and climb the border of an eligible foreground window. Position, timing, and a safe landing all count, so not every app window is climbable. That toggle controls foreground windows only; exploring the left and right edges of your monitor is a separate routine.
 
 <a id="玩具互动"></a>
 
@@ -112,7 +112,7 @@ Banban walks along the bottom edge of your desktop, stops to look around or groo
 
 ### Different toys, different ways to play
 
-Bring out a toy and it appears at the desktop's edge, waiting for you to handle it. You can take over when Banban is playing by herself, too. Choosing another toy puts the previous one away first.
+Select a toy and it lands at the desktop edge ready for you to handle. You can jump in while Banban is playing on her own, and picking a new toy puts the last one away first.
 
 <table>
   <tr>
@@ -120,8 +120,8 @@ Bring out a toy and it appears at the desktop's edge, waiting for you to handle 
     <td width="50%"><img src="media/sleep-motion.gif" alt="Actual running demo: sleeping Banban keeps breathing gently as she is moved with care." width="100%"></td>
   </tr>
   <tr>
-    <td><strong>Play for a little while</strong><br>She notices the object first, then approaches, makes contact, and responds. She does not promise to bring it back every time.</td>
-    <td><strong>Gently, she is asleep</strong><br>Move her slowly and she can keep sleeping. Hasty movements disturb her; a sudden fast pull wakes her up.</td>
+    <td><strong>Play for a little while</strong><br>She spots the toy first, then walks over, makes contact, and reacts. No promise she brings it back every time.</td>
+    <td><strong>Gently, she is asleep</strong><br>Drag slowly and she keeps dozing; hasty moves jostle her, and a sudden yank wakes her up.</td>
   </tr>
 </table>
 
@@ -129,17 +129,17 @@ Bring out a toy and it appears at the desktop's edge, waiting for you to handle 
 
 | Toy | What you do | How she might respond |
 | --- | --- | --- |
-| Soft ball | Hold it, move your hand, and release to toss it gently. Hold still before releasing to set it down instead. | Bring it back, keep it to play with, bat it away, or ignore it for now. |
-| Paper ball | Move your hand and release to toss it gently, or hold still before setting it down. | Roll it a short way, give it a light tap, or just watch. |
-| Cloth mouse | Move your hand and release to toss it gently, or hold still before setting it down. You can also drag it along the ground, pause, then move it again. | Crouch and wait for a chance to approach and pounce. |
-| Ball of yarn | Hold it and slowly draw it along the ground. Do not throw the yarn like a ball. | Follow the loose end, reach out a paw, or watch over the thread. Give her time to follow. |
-| Feather wand | Hold it and sway it gently from side to side. | Turn her head to watch before deciding whether to reach out. When it is held high, she watches first. |
-| Little bell | Hold it and give it a few gentle shakes. | Turn an ear toward the sound, then decide whether to come closer. |
-| Snuffle mat | Move it nearby, set it down, and leave a little quiet. | Walk over and search for three treats, one at a time. Each treat requires actual contact. |
+| Soft ball | Hold, flick, and release to toss gently; hold still before releasing to set it down. | Bring it back, keep batting it around, knock it away, or ignore it for now. |
+| Paper ball | Flick to toss gently, or pause before releasing to set it down. | Give it a short roll, tap it lightly, or just watch. |
+| Cloth mouse | Toss gently, set it down, or drag it along the floor in short stops and starts. | Crouch low, wait for an opening, then creep closer and pounce. |
+| Ball of yarn | Hold and draw it slowly across the bottom edge instead of throwing it. | Follow the loose thread, reach a paw out, or guard the strand. |
+| Feather wand | Hold and sway softly side to side. | Track it with her eyes before deciding to bat; when held high, she watches first. |
+| Little bell | Hold and give a few gentle shakes. | Tilt an ear toward the chime, then decide whether to walk over. |
+| Snuffle mat | Set it down nearby and give her a quiet moment. | Walk over and sniff out three treats one by one, making real contact for each. |
 
-Taking the snuffle mat away interrupts the search. Picking it up again does not automatically refill it; an empty mat can be refilled explicitly from the toy menu. Each toy has its own familiarity and short-term boredom. Repeated invitations do not guarantee that she will want to play more, and sleeping Banban will not be forced awake just to show off a toy.
+Moving the snuffle mat mid-search interrupts her, and picking it up does not auto-refill it; refill an empty mat from the toy menu. Each toy tracks familiarity and short-term boredom, so spamming a toy does not make her keener, and bringing out a toy will not force her awake.
 
-**A small example:** You toss the soft ball just after Banban wakes up. The ball lands first; she notices it, then decides whether to walk over. If she feels like playing, she may pounce and bring it back. If she is still sleepy, she may only stare for a while. Throwing it a few more times will not necessarily help. Cats need a rest too.
+**A small example:** You toss the soft ball right after Banban wakes up. The ball lands, she tracks it, and then decides whether to head over. When rested, she may pounce and carry it back; when groggy, she may only stare. Tossing it over and over rarely helps. Cats need downtime too.
 
 [Read the full guide to toys, dragging, and sleep →](docs/USER-GUIDE.md)
 
@@ -151,17 +151,17 @@ Taking the snuffle mat away interrupts the search. Picking it up again does not 
 
 ### Time spent together
 
-There is a real wait between encounters. By default, the next new encounter becomes due after **3 hours**; you can also choose **1 hour / 30 minutes** in “小设置” (Small settings). If she is sleeping or playing when the time comes, or you are still reading the previous story, the automatic encounter waits a little longer.
+Encounters pace themselves with real waiting time: **3 hours** by default, or **1 hour / 30 minutes** in "小设置" (Small settings). If an encounter comes due while she is sleeping, playing, or you are still reading the previous one, it waits until you are both free.
 
-Right-click to view an encounter that is already due, or resume a story you put away. This does not skip the wait for a new encounter. Dialogue and follow-up choices within the same encounter can continue without that wait.
+Right-click to open a due encounter or resume a story you set aside. That never skips the cooldown for a brand-new encounter, while choices within the same story continue immediately.
 
 <p align="center"><img src="media/story-preview.png" alt="Four choices in the ginkgo-leaf story demo: press gently and let go, follow the leaf in circles, sniff the leaf and its stem, or turn to look elsewhere." width="500"></p>
 
-For example, a ginkgo leaf comes to rest beside her paw. Choose “轻按一下，再松开” (Press gently, then let go), and she watches, touches it lightly, then draws her paw back:
+Suppose a ginkgo leaf settles by her paw. Pick "轻按一下，再松开" (Press gently, then let go), and she studies it, taps lightly, and pulls her paw back:
 
 > The leaf stops beneath her paw pad. Banban lets go, waits for the wind to nudge it away a little, then tilts her head to see whether it is still moving.
 
-After that choice, you can gently wave the same leaf and keep playing with her. Small objects from a story can become little interactions at the desktop's edge, too.
+After that choice, you can even wave that same leaf to keep playing together. Little keepsakes from stories sometimes stay right on your desk as props.
 
 ```mermaid
 flowchart TD
@@ -176,17 +176,17 @@ flowchart TD
     class A,B,C,D,E warm;
 ```
 
-Endings depend on your experiences along the way and whether their prerequisites have been met. Reaching one opens a separate ending window, and you can keep exploring after reading it. The **口袋回忆册** (Pocket memory book) keeps the 30 most recent experiences and the endings you have collected. Small everyday bubbles and fuller displays for important moments each have their place.
+Endings unlock naturally from your shared experiences and prerequisites. Each opens in its own ending window and lets you keep exploring afterward, while **口袋回忆册** (Pocket memory book) stores your 30 latest experiences and collected endings.
 
-Wondering why she did not chase the ball, why right-clicking still leaves you waiting, or whether you can move her while she sleeps? The [behavior and story examples](docs/BEHAVIOR.md) walk through specific situations while leaving the endings for you to discover.
+Curious why she skipped the ball, why right-click still shows a wait, or how gently you have to drag her while sleeping? See [behavior and story examples](docs/BEHAVIOR.md) (spoiler-free on endings).
 
 <a id="更新与存档"></a>
 
 ## Updates and saves
 
-The installed version has supported automatic updates through GitHub since **0.7.38**. Earlier versions, portable builds, and versions run directly from an extracted archive need a one-time installation of a newer installer build first.
+Installed builds have supported GitHub auto-updates since **0.7.38**. Older versions, portable builds, and extracted zips need one manual install of a newer `.exe` first.
 
-Banban checks for updates about 45 seconds after launch, then every 6 hours. New versions download in the background. Once a download is ready, choose “小设置 → 重启更新” (Small settings → Restart to update) to save her memories and install the new version:
+Banban checks for updates roughly 45 seconds after launch, then every 6 hours, downloading new releases quietly in the background. When ready, pick "小设置 → 重启更新" (Small settings → Restart to update) to save her memories and install:
 
 ```text
 启动约 45 秒后检查 → 此后每 6 小时检查 → 有新版则后台下载
@@ -194,12 +194,12 @@ Banban checks for updates about 45 seconds after launch, then every 6 hours. New
                           小设置：重启更新 → 保存记忆 → 安装新版
 ```
 
-- Check manually at any time through **right-click → 小设置 → 检查更新** (Small settings → Check for updates).
-- A small notice appears when the download finishes. You decide when to restart and update; quitting normally does not install it automatically.
-- Memories are saved before updating. Installation does not continue if saving fails or the downloaded update fails verification.
-- Story progress and memories are stored on this computer at `%APPDATA%\banban-desktop-pet`, with local backup and recovery support. **Local saves are not cloud sync between computers.**
-- Before making a backup or moving to another computer, quit normally, then copy the entire save directory. Do not overwrite files while Banban is running. Taking only the installer to a new computer will not transfer your relationship or story progress.
-- Everyday play needs no account or continuous internet connection. If GitHub is unreachable, you can keep spending time with Banban and check for updates later.
+- Check manually anytime via **right-click → 小设置 → 检查更新** (Small settings → Check for updates).
+- A small prompt appears once the download completes, letting you decide when to restart; quitting normally never forces an install.
+- Memories save before installation starts, and updates abort if saving or download verification fails.
+- Progress and memories live locally in `%APPDATA%\banban-desktop-pet` with local backups. **Local saves do not cloud-sync across PCs.**
+- To back up or migrate PCs, quit normally and copy the entire save folder (never overwrite while Banban is running). Copying only the installer starts a fresh save.
+- Daily play needs no account or continuous internet; if GitHub is unreachable, keep playing and check for updates later.
 
 [Installation, moving saves, and common questions →](docs/FAQ.md) · [Versions and release notes →](https://github.com/yuzhang-zhong/banban-desktop-releases/releases)
 
@@ -207,21 +207,12 @@ Banban checks for updates about 45 seconds after launch, then every 6 hours. New
 
 ## Privacy and safety
 
-- **Memories stay on this computer.** There is currently no account login or cloud sync between computers. Save files contain your play history; you do not need to publish the whole file when reporting a problem.
-- **Window climbing uses only window information.** It reads position, size, visibility, and an identifier used to recognize the same window. It does not read window titles, screen pixels, keyboard input, or document contents. You can turn it off in “小设置” (Small settings).
-- **Stories do not rely on online chat.** Bubbles and stories come from local content and state rules. Networking is mainly for checking and downloading updates from GitHub; your play memories do not need to be uploaded to a chat service.
-- **Keep system protection on.** The installer is not yet Windows code-signed. If security software explicitly reports a malware name, or installation fails, provide the warning text, version number, and download source in Issues. Do not turn off protection.
+- **Memories stay local.** No account login and no cloud sync. Save files hold your play history; you do not need to attach the full file when reporting bugs.
+- **Window climbing reads geometry only.** It checks window position, size, visibility, and a window ID, never window titles, screen pixels, keystrokes, or document contents, and can be switched off in "小设置".
+- **Stories run offline.** Bubbles and encounters are driven by local content and state rules; network access is only for GitHub update checks and downloads.
+- **Keep system security on.** The installer is not Windows code-signed yet. If antivirus software flags a specific threat name or blocks installation, open an Issue with the message text, version, and download link instead of turning protection off.
 
 <a id="文档与反馈"></a>
-
-## Frequently Asked Questions (FAQ)
-
-<details>
-<summary>How is Pixel Banban different from Shimeji, Desktop Goose, Bongo Cat, Neko, or Wallpaper Engine pets?</summary>
-
-Unlike chaotic prank pets (**Desktop Goose**), classic **Shimeji / Neko** applets, or resource-heavy **Steam / Wallpaper Engine** widgets, **Pixel Banban** is a lightweight standalone Windows 10/11 x64 transparent calico cat companion with **zero taskbar clutter, zero ads, zero account login, 7 interactive toys** (yarn ball, feather wand, snuffle mat, cloth mouse, soft ball, paper ball, bell), optional window-edge climbing, and a one-click quiet **sleep mode** for distraction-free coding or meetings.
-
-</details>
 
 ## Guides and feedback
 
@@ -233,19 +224,28 @@ Unlike chaotic prank pets (**Desktop Goose**), classic **Shimeji / Neko** applet
 | Changes and installation assets for each version | [Release history](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) |
 | Problems while playing, or ideas for little everyday moments | [Choose a feedback template](https://github.com/yuzhang-zhong/banban-desktop-releases/issues/new/choose) |
 
-> **Documentation version:** The three guides are based on **0.7.38**. **The “同步记忆” (Sync memories) entry was removed starting with 0.7.39.** Progress still saves automatically on this computer, with backups retained. Where menus differ, follow the current interface and release notes. “同步记忆” in the older guides does not mean cloud sync.
+> **Documentation version:** The three guides reflect **0.7.38**. **Starting in 0.7.39, the "同步记忆" (Sync memories) menu item was removed** while automatic local saves and backups remain active. Follow the live interface and release notes where menus differ; "同步记忆" in older docs never meant cloud sync.
 
-If an animation transition, a toy response, or a story does not seem right, please [report it](https://github.com/yuzhang-zhong/banban-desktop-releases/issues/new/choose). Try to include:
+Spot a glitchy animation, odd toy reaction, or story bug? Please [open an issue](https://github.com/yuzhang-zhong/banban-desktop-releases/issues/new/choose) with:
 
-- The Banban version and Windows version.
-- What you did before the problem, how you expected her to respond, and what actually happened.
-- Whether it happens every time. If needed, include a screenshot or short recording of the relevant area, with personal information hidden first.
+- Your Banban version and Windows version.
+- What you did right before, what you expected, and what happened instead.
+- Whether it repeats reliably, plus a cropped screenshot or short clip (hiding personal info) if helpful.
 
 <a id="关于展示素材"></a>
 
 ### About the presentation media
 
-The cover and presentation images use real characters and props; see the version labels in the images. GIFs show the app actually running. Demo backgrounds make the transparent desktop pet easier to see; they will not become your desktop wallpaper after installation.
+The cover and gallery use real sprites and toy art (see version stamps on each image), and GIFs capture live runs. Demo backgrounds exist only so the transparent pet stays visible; installing the app never changes your desktop wallpaper.
+
+## Frequently Asked Questions (FAQ)
+
+<details>
+<summary>How is Pixel Banban different from Shimeji, Desktop Goose, Bongo Cat, Neko, or Wallpaper Engine pets?</summary>
+
+Unlike prank pets (**Desktop Goose**), classic **Shimeji / Neko** applets, or heavier **Steam / Wallpaper Engine** widgets, **Pixel Banban** is a lightweight standalone Windows 10/11 (x64) transparent calico cat companion with **no taskbar clutter, no ads, no account login, 7 interactive toys** (yarn ball, feather wand, snuffle mat, cloth mouse, soft ball, paper ball, bell), optional window-edge climbing, and a one-click **continuous sleep mode** for distraction-free coding or meetings.
+
+</details>
 
 ---
 
@@ -253,11 +253,11 @@ The cover and presentation images use real characters and props; see the version
 
 ## Related Projects
 
-Part of the open-source creative apps & interactive experiences portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+More creative apps and interactive projects by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
 
-- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — *FriesCraft*: Zero-build Three.js + cannon-es 3D physics French fries stacking browser game.
-- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — Interactive 120-chapter Next.js + D3 emotional landscape for *Dream of the Red Chamber*.
-- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — *Passage of Meaning (词渡)*: Interactive corpus-backed atlas of Chinese word histories.
-- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect): *FriesCraft*, a zero-build Three.js + cannon-es 3D physics French-fry stacking game.
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Interactive 120-chapter Next.js + D3 emotional landscape for *Dream of the Red Chamber*.
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning): *Passage of Meaning (词渡)*, a corpus-backed atlas of Chinese word histories.
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill): Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
 
 > AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
