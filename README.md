@@ -8,14 +8,14 @@
   <img src="https://img.shields.io/badge/architecture-x64-847264?style=flat-square" alt="64 位 x64 安装版">
 </p>
 
-<h1 align="center">像素斑斑 Pixel Banban · Windows 桌宠 (Calico Cat Desktop Pet)</h1>
+<h1 align="center">像素斑斑</h1>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 <p align="center">
 <strong>给桌面留一点位置，斑斑想住进来。</strong><br>
-Windows 10 / 11 桌面上的像素风三花猫透明桌宠：会散步、犯困、爬窗口边、玩逗猫棒和毛线球，也会慢慢解锁日常小故事。<br>
-Pixel Banban: a cozy pixel-art calico cat desktop pet for Windows 10/11 that strolls along the screen edge, climbs window borders, plays with yarn and feather wands, and unlocks quiet everyday stories.
+一只住在 Windows 桌面上的像素风三花小猫。她会沿着屏幕底边散步、犯困、理毛、爬上窗口边，也会玩逗猫棒和毛线球。<br>
+大多数时候她过着自己的小日子；偶尔会有小故事找上门，等你选下一步怎么走。
 </p>
 
 <p align="center">
@@ -38,11 +38,7 @@ Pixel Banban: a cozy pixel-art calico cat desktop pet for Windows 10/11 that str
   <a href="#文档与反馈">文档与反馈</a>
 </p>
 
-> **一句话速览 / Quick answer：** 面向 Windows 10 / 11 的像素风三花小猫桌面宠物（Pixel Banban），不占任务栏，上班摸鱼时还能一键开启安静持续睡觉，不像传统 Shimeji、Desktop Goose 或 Bongo Cat 那样挡视线弹窗。平时她就在屏幕底边散步打盹，偶尔顺着打开的窗口往上爬，拿逗猫棒和毛线球能逗她玩，隔一段时间还会触发本地小剧情。 / A quiet pixel-art calico cat desktop pet for Windows 10/11 (x64) with no taskbar clutter and a one-click continuous sleep mode for work. She strolls along the bottom edge of your screen, climbs open app windows, plays with seven toys like yarn, feather wands, and a snuffle mat, and unlocks local everyday stories.
-
-这里是像素斑斑的**软件下载与产品说明仓库**，存放 Windows 安装包、自动更新元数据、使用文档和展示素材；应用源码与个人存档不在本仓库内。
-
----
+这里是像素斑斑的软件下载与产品说明仓库，存放 Windows 安装包、自动更新元数据、使用文档和展示素材；应用源码与个人存档不在本仓库内。
 
 ## 下载安装
 
@@ -54,9 +50,9 @@ Pixel Banban: a cozy pixel-art calico cat desktop pet for Windows 10/11 that str
 
 ### 三步，把斑斑接到桌面
 
-1. **下载。** 直接下载上面的 `.exe` 安装包，或在最新发布页附件里选 `Banban-Setup-版本.exe`。`.blockmap` 和 `latest.yml` 仅供自动更新使用，不需要手动打开；GitHub 自动生成的「Source code」压缩包也不是安装包。
-2. **安装。** 按向导选好目录并启动。目前支持 Windows 10 / 11（x64），暂未提供 macOS、Linux 或手机版安装包。
-3. **认识她。** 右键斑斑就能打开「陪她玩」或「小设置」。找不到猫时点一下系统托盘里的斑斑图标，或在「小设置」里选「回到角落」（托盘图标可能折叠在 Windows 隐藏图标区）。
+1. 下载上面的 `.exe` 安装包，或在最新发布页附件里选 `Banban-Setup-版本.exe`。`.blockmap` 和 `latest.yml` 仅供自动更新使用，不需要手动打开；GitHub 自动生成的「Source code」压缩包也不是安装包。
+2. 运行安装向导并启动。目前支持 Windows 10 / 11（x64），暂未提供 macOS、Linux 或手机版安装包。
+3. 右键斑斑就能打开「陪她玩」或「小设置」。找不到猫时点一下系统托盘里的斑斑图标，或在「小设置」里选「回到角落」（托盘图标可能折叠在 Windows 隐藏图标区）。
 
 > **安装前请留意：** 当前安装包尚未签 Windows 代码签名证书，SmartScreen 可能会弹出「Windows 已保护你的电脑」。确认文件下载自本仓库的正式 Release 后再决定是否继续运行即可，不需要关闭系统安全软件。支持自动更新不代表已经过代码签名。
 
@@ -89,7 +85,7 @@ Pixel Banban: a cozy pixel-art calico cat desktop pet for Windows 10/11 that str
 
 > 动图与剧情截图录自隔离演示环境，不含个人桌面或存档。封面、姿态图与玩具图采用 **0.7.38** 游戏真实素材排版，最新玩法与修正以[发布记录](https://github.com/yuzhang-zhong/banban-desktop-releases/releases)为准；展示图里的纯色背景与说明文字不是桌宠界面的一部分。
 
-**窗口边缘也是小探险。** 在「小设置」里打开「爬前台窗口边」后，她可能会凑近并爬上合适的前台窗口边框。攀爬受位置、时机和落地条件约束，并非每个应用的每条边都能爬。这个开关只管前台窗口；屏幕左右边缘的日常溜达是独立行为。
+窗口边缘也是她的小探险。在「小设置」里打开「爬前台窗口边」后，她可能会凑近并爬上合适的前台窗口边框。攀爬受位置、时机和落地条件约束，并非每个应用的每条边都能爬。这个开关只管前台窗口；屏幕左右边缘的日常溜达是独立行为。
 
 ## 玩具互动
 
@@ -122,7 +118,7 @@ Pixel Banban: a cozy pixel-art calico cat desktop pet for Windows 10/11 that str
 
 中途拿走嗅闻垫会打断翻找，重新抓起不会自动补满，空垫需要在玩具菜单里手动补充。每件玩具都有熟悉度和短期厌倦，连着邀请未必更起劲，睡着时也不会为了掏玩具而把她硬叫醒。
 
-**一个小例子：** 你把软球丢出去时，斑斑刚好刚睡醒。球先落地，她盯着看一会儿，再决定走不走过去。想玩时可能扑上去叼回来，还犯困时也许只是发会儿呆。连丢好几次也没用，小猫也要歇一歇。
+举个小例子：你把软球丢出去时，斑斑刚好刚睡醒。球先落地，她盯着看一会儿，再决定走不走过去。想玩时可能扑上去叼回来，还犯困时也许只是发会儿呆。连丢好几次也没用，小猫也要歇一歇。
 
 [查看完整的玩具、拖动与睡眠说明 →](docs/USER-GUIDE.md)
 
@@ -180,10 +176,10 @@ flowchart TD
 
 ## 隐私与安全
 
-- **记忆只留本机。** 没有账号登录，也没有云同步；存档记着你的游玩经历，反馈 bug 时不必把整份存档传到网上。
-- **爬窗口只读几何信息。** 仅获取窗口位置、尺寸、可见状态与用于识别同一窗口的标识，不读窗口标题、屏幕像素、键盘输入或文档内容，随时可在「小设置」里关闭。
-- **剧情本地运行。** 气泡与小故事全靠本地内容与状态机驱动，联网只用于从 GitHub 检查并下载更新，不会把游玩记忆上传到外部聊天服务。
-- **保持系统防护开启。** 安装包暂未做 Windows 代码签名；如果安全软件明确报出具体恶意软件名称，或安装失败，请带提示截图、版本号和下载来源提 Issue，不要关闭防护。
+- 记忆只留本机，没有账号登录，也没有云同步；存档记着你的游玩经历，反馈 bug 时不必把整份存档传到网上。
+- 爬窗口只读窗口位置、尺寸、可见状态与用于识别同一窗口的标识，不读窗口标题、屏幕像素、键盘输入或文档内容，随时可在「小设置」里关闭。
+- 气泡与小故事全靠本地内容与状态机驱动，联网只用于从 GitHub 检查并下载更新，不会把游玩记忆上传到外部聊天服务。
+- 安装包暂未做 Windows 代码签名；如果安全软件明确报出具体恶意软件名称，或安装失败，请带提示截图、版本号和下载来源提 Issue，不要关闭系统防护。
 
 ## 文档与反馈
 
@@ -197,37 +193,17 @@ flowchart TD
 
 > **文档版本提示：** 三份使用文档基于 **0.7.38** 编写；**0.7.39 起移除了「同步记忆」入口**，进度仍自动保存在本机并留有备份。如遇菜单出入，以当前界面和发布记录为准（旧文档里的「同步记忆」也只是本地存盘，不是云同步）。
 
-如果发现动作卡顿、玩具互动异常或剧情错乱，欢迎[提交问题](https://github.com/yuzhang-zhong/banban-desktop-releases/issues/new/choose)，尽量附上：
-
-- 斑斑版本号和 Windows 版本。
-- 出问题前的操作、你预期的反应，以及实际发生了什么。
-- 能否稳定复现；方便的话附一张打码后的局部截图或短录屏。
+如果发现动作卡顿、玩具互动异常或剧情错乱，欢迎[提交问题](https://github.com/yuzhang-zhong/banban-desktop-releases/issues/new/choose)，尽量附上斑斑版本号、Windows 版本、出问题前的操作与实际表现，以及能否稳定复现；方便的话可附一张打码后的局部截图或短录屏。
 
 ### 关于展示素材
 
 封面与展示图使用真实角色与道具素材（版本见图中标注），动图为实机运行片段。演示用的纯色背景只为让透明桌宠看得更清，安装后不会改动你的桌面壁纸。
 
-## 常见问答速览 · Quick FAQ
-
-- **上班或写作业时会不会一直弹窗打扰、占任务栏？** 不会。主窗口全透明且不占任务栏，没触发偶遇时斑斑只在桌边散步、理毛或打盹；需要彻底安静时右键开「持续睡觉」即可。
-- **How is Pixel Banban different from Shimeji, Desktop Goose, or Bongo Cat?** Besides walking and optional window-edge climbing, Banban tracks mood and energy, responds uniquely to seven gesture-based toys (yarn, feather wand, bell, snuffle mat, and more), and unlocks short interactive stories saved locally.
-- **Does it require an account, constant internet, or macOS/Linux?** No account or always-on connection is needed, and memories stay local. Installers currently target **Windows 10 / 11 (x64)** via [GitHub Releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest).
-
-## English
-
-**Pixel Banban** (*像素斑斑*) is a cozy pixel-art calico cat desktop pet for **Windows 10 / 11 (x64)**. She strolls along the bottom edge of your monitor, naps, grooms, climbs foreground window edges, plays with seven interactive toys (soft ball, paper ball, cloth mouse, yarn, feather wand, bell, and snuffle mat), and gradually unlocks short everyday stories stored locally on your PC. Grab the installer from [GitHub Releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest) or read the [full English README](README.en.md).
-
----
-
 <p align="center"><sub>不用一直陪她做什么。桌边多一只猫，也可以只是多一点日常。</sub></p>
 
 ## 相关项目
 
-来自 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的其他创意桌面与交互应用：
-
-- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect)：薯条建筑师，零构建 Three.js + cannon-es 3D 物理薯条搭塔网页游戏。
-- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)：《红楼梦》120 回大观园情绪热力地图与 D3 人物关系图谱。
-- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning)：词渡，沿着带年份历史语料观看汉语词义百年演变的交互图谱。
-- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill)：按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
-
-> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。
+- [薯条建筑师 · mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect)：用薯条和麦乐鸡试重心、在起风时搭高塔的 3D 物理网页小游戏。
+- [红楼梦情绪地景图](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)：按 120 回流转重读大观园的空间情绪与人物聚散。
+- [词渡 · passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning)：沿着带年份的历史语料和课本名篇，看汉语词语几百年间的意思变化。
+- [陪看搭子 · MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill)：按字幕时间轴防剧透的 AI 陪看电影助手。
