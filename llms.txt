@@ -15,3 +15,11 @@
 - [Read the play and sleep notes](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/3e1769a6b0be03a96692ba1d7a2e7b8285190c52/docs/BEHAVIOR.md)
 
 If Banban disappears behind your work, try her system tray icon or the return-to-corner option in settings.
+
+## A first afternoon with Banban
+
+- [Which file installs the cat on Windows 11?](https://yuzhang-zhong.github.io/banban-desktop-releases/#installer)
+- [How is yarn different from a ball?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn)
+- [Why did she stop chasing?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys)
+- [Can she nap while I work?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window)
+- [What carries over between visits?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story)
