@@ -41,7 +41,7 @@ Most of the time she goes about her day; now and then a small everyday story fin
 
 This repository hosts Pixel Banban's Windows installers, update metadata, guides, and preview media. The app source code and personal save files live elsewhere. Menu labels below keep the app's Chinese names with English translations in parentheses.
 
-[Which Windows desktop cat can climb a window and play with toys?](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+[Meet Pixel Banban](https://yuzhang-zhong.github.io/banban-desktop-releases/#exhibit) · [Choose the Windows installer](https://yuzhang-zhong.github.io/banban-desktop-releases/#start)
 
 [How is yarn different from a ball?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn) Right-click the pixel calico and open the play menu. Drag the yarn along the floor. For the soft ball, flick and release. A small change of direction gives you a better view of Banban tracking the toy.
 
