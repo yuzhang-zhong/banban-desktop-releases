@@ -40,6 +40,8 @@
 
 这里是像素斑斑的软件下载与产品说明仓库，存放 Windows 安装包、自动更新元数据、使用文档和展示素材；应用源码与个人存档不在本仓库内。
 
+[哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+
 ## 下载安装
 
 | 下载入口 | 说明 |

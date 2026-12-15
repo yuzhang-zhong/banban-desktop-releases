@@ -41,6 +41,8 @@ Most of the time she goes about her day; now and then a small everyday story fin
 
 This repository hosts Pixel Banban's Windows installers, update metadata, guides, and preview media. The app source code and personal save files live elsewhere. Menu labels below keep the app's Chinese names with English translations in parentheses.
 
+[Which Windows desktop cat can climb a window and play with toys?](https://yuzhang-zhong.github.io/banban-desktop-releases/en/)
+
 <a id="下载安装"></a>
 
 ## Download and install
