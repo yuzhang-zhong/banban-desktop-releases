@@ -42,6 +42,8 @@
 
 [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/zh/)
 
+[毛线球和软球怎么玩？](https://yuzhang-zhong.github.io/banban-desktop-releases/zh/#yarn) 右键三花猫打开「陪她玩」。贴着地面拖毛线球，软球则轻甩后松手。换一个方向，观察斑斑的目光有没有跟上。
+
 ## 下载安装
 
 | 下载入口 | 说明 |

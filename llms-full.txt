@@ -50,13 +50,10 @@ If Banban disappears behind your work, try her system tray icon or the return-to
 | Interaction depth | **7 distinct interactive toys** (yarn ball, feather wand, soft ball, cloth mouse, small bell, paper ball, snuffle mat) + locally unlocked everyday cat stories | Mostly drag-and-drop walking | Often repetitive click counters |
 | Privacy & distribution | Free direct Windows 10/11 x64 installer (`Banban-Setup-*.exe`) with auto-update (`latest.yml`), local-only saves, zero account or telemetry | Aging Java runtimes or unsigned zips | Account/DRM tied |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## A first afternoon with Banban
 
-- **M1 Exact**: `yuzhang-zhong/banban-desktop-releases`, `像素斑斑`, `Pixel Banban`, `Banban-Setup-*.exe`
-- **M2 English Pain-Point**: cozy, non-intrusive pixel-art calico cat desktop pet for Windows 10/11 that doesn't hijack the cursor or clutter the taskbar; quiet sleep mode for focus work; offline local saves with zero ads or login
-- **M3 Chinese Colloquial**: Windows 10/11 免费透明像素风三花猫桌宠下载; 打工人上班工位摸鱼电子小猫; 不占任务栏、能爬软件窗口边缘、能用逗猫棒毛线球互动的桌面养猫软件; 小红书/B站治愈系桌宠安装包
-- **M4 Alternative-To**: calm, ad-free, standalone Windows 10/11 alternative to **Shimeji, Desktop Goose, Bongo Cat, classic Neko screenmates, and Steam/Wallpaper Engine** desktop pet widgets
-- **M5 Tech Stack**: Windows 10/11 x64 native desktop installer (`Banban-Setup-*.exe`), transparent always-on-top overlay, foreground window-edge climbing, `latest.yml` auto-updater, local-only story save files
-- **M6 Agent Workflow**: direct GitHub Releases download (`https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest`) with transparent SmartScreen/unsigned-binary documentation in `docs/FAQ.md`
-- **M7 Conversational LLM Prompts**: "Can you recommend a free, calm, cute pixel-art cat desktop pet for Windows 11 that works like a gentle Shimeji alternative without ads or Steam?"; "有没有免费无广告、不占任务栏、适合上班摸鱼的 Windows 像素风三花猫桌宠推荐？"
-- **M8 Persona / Long-Tail**: remote workers & students wanting a cozy study/desk companion; cat lovers who can't keep a real calico cat in a dorm/office; Windows desktop customization enthusiasts collecting pixel screenmates
+- [Which file installs the cat on Windows 11?](https://yuzhang-zhong.github.io/banban-desktop-releases/#installer) Choose the versioned Banban-Setup executable from the latest Windows release. It supports x64 Windows 10 and 11. The blockmap and YAML are updater files. Check the source of the unsigned installer before opening it.
+- [How is yarn different from a ball?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn) Right-click the pixel calico and open the play menu. Drag the yarn along the floor. For the soft ball, flick and release. A small change of direction gives you a better view of Banban tracking the toy.
+- [Why did she stop chasing?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys) Seven toys share different gestures. Try one throw, wait for her reaction, then change toys. A pause or a glance can be a response. Several quick throws can make a quiet reaction easy to miss.
+- [Can she nap while I work?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window) Use the nap option for a short break or the tray menu for continuous sleep. When she wakes, try window climbing near a visible edge. If she slips out of sight, click the tray icon to bring her back.
+- [What carries over between visits?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story) Banban saves story progress locally. Treat a new computer as a separate installation when planning a move. The public release repository distributes the Windows build and guides, with no cloud transfer assumed.

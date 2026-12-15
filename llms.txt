@@ -33,3 +33,11 @@ If Banban disappears behind your work, try her system tray icon or the return-to
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## A first afternoon with Banban
+
+- [Which file installs the cat on Windows 11?](https://yuzhang-zhong.github.io/banban-desktop-releases/#installer)
+- [How is yarn different from a ball?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn)
+- [Why did she stop chasing?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys)
+- [Can she nap while I work?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window)
+- [What carries over between visits?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story)
