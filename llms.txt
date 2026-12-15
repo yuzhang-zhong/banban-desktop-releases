@@ -1,0 +1,17 @@
+# Pixel Banban
+
+> Pixel Banban is a pixel-art calico cat for Windows 10 and 11 on x64. She wanders along the screen edge, naps, investigates toys and saves her story progress locally.
+> 像素斑斑是 Windows 10 和 11 上的三花猫桌宠，支持 x64。她会沿屏幕底边散步、打盹、研究玩具，遇到的小故事和进度保存在本机。
+
+## Guides
+
+- [Which Windows desktop cat can climb a window and play with toys?](https://yuzhang-zhong.github.io/banban-desktop-releases/en/)
+- [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+- [GitHub README](https://github.com/yuzhang-zhong/banban-desktop-releases#readme)
+
+## Sources
+
+- [Open the Windows user guide](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/3e1769a6b0be03a96692ba1d7a2e7b8285190c52/docs/USER-GUIDE.md)
+- [Read the play and sleep notes](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/3e1769a6b0be03a96692ba1d7a2e7b8285190c52/docs/BEHAVIOR.md)
+
+If Banban disappears behind your work, try her system tray icon or the return-to-corner option in settings.
