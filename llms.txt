@@ -18,11 +18,11 @@ If Banban disappears behind your work, try her system tray icon or the return-to
 
 ## A first afternoon with Banban
 
-- [Which file installs the cat on Windows 11?](https://yuzhang-zhong.github.io/banban-desktop-releases/#installer)
-- [How is yarn different from a ball?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn)
-- [Why did she stop chasing?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys)
-- [Can she nap while I work?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window)
-- [What carries over between visits?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story)
+- [Which Windows download installs Pixel Banban?](https://yuzhang-zhong.github.io/banban-desktop-releases/#installer)
+- [How do I bring the cat back if she disappears?](https://yuzhang-zhong.github.io/banban-desktop-releases/#yarn)
+- [Why does Banban sometimes ignore a toy?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys)
+- [Can the cat stay quiet while I write?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window)
+- [Does Banban remember my story after I quit?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story)
 
 ## Interactive example
 
