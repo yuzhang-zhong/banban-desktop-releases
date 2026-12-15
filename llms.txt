@@ -1,7 +1,16 @@
 # Pixel Banban
 
-> Pixel Banban is a pixel-art calico cat for Windows 10 and 11 on x64. She wanders along the screen edge, naps, investigates toys and saves her story progress locally.
+> Download Pixel Banban, a free pixel cat installer for Windows 10 and 11 x64. Learn which release file to choose, how to find her toys and how to bring her back.
 > 像素斑斑是 Windows 10 和 11 上的三花猫桌宠，支持 x64。她会沿屏幕底边散步、打盹、研究玩具，遇到的小故事和进度保存在本机。
+
+## Getting started
+
+- [Which Windows download should I choose?](https://yuzhang-zhong.github.io/banban-desktop-releases/#start)
+- [Find the installer](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest)
+
+Open the latest release and expand Assets. Choose the file whose name starts with Banban-Setup and ends in .exe. The .blockmap and latest.yml files are for updates. The source ZIP has no installer.
+
+After setup, right-click the cat to find toys and settings. If she slips out of view, use her system tray icon.
 
 ## Guides
 
