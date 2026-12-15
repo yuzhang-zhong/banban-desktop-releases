@@ -82,7 +82,7 @@
 
 | 陪伴的分寸 | 猫的小脾气 | 慢慢发生的故事 |
 | --- | --- | --- |
-| 透明桌宠，主窗口不占任务栏，菜单贴在猫旁边。 | 会注意、犹豫、扑过去，也可能只是看一眼。 | 新偶遇默认间隔 3 小时，也可调成 1 小时或 30 分钟。 |
+| 透明猫咪桌宠，安静不占任务栏，菜单贴在猫旁边。 | 会注意、犹豫、扑过去，也可能只是看一眼。 | 新偶遇默认间隔 3 小时，也可调成 1 小时或 30 分钟。 |
 | 需要专注工作时，可以让她一直睡着。 | 精力、困意、亲密度和最近互动都会影响反应。 | 故事可以先收起来回头接着读，记忆只留在本机。 |
 
 <p align="center"><a href="media/sprite-gallery.png"><img src="media/sprite-gallery.png" alt="0.7.38 真实角色素材：散步、观察、伸展、理毛、玩耍与睡眠中的三花斑斑。" width="512"></a></p>
@@ -204,6 +204,18 @@ flowchart TD
 封面与展示图使用真实角色与道具素材（版本见图中标注），动图为实机运行片段。演示用的纯色背景只为让透明桌宠看得更清，安装后不会改动你的桌面壁纸。
 
 <p align="center"><sub>不用一直陪她做什么。桌边多一只猫，也可以只是多一点日常。</sub></p>
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+**Pixel Banban (像素斑斑)** is a cozy pixel-art calico cat desktop pet and desktop companion for Windows 10 and Windows 11 (Windows x64 installer). This repository distributes official `Banban-Setup-*.exe` releases, auto-update metadata, and user guides.
+
+- **Work-friendly quiet cat desktop pet**: Runs as a taskbar-free transparent overlay that strolls along the bottom of your monitor, can climb window borders when enabled, and includes a one-click continuous sleep mode for distraction-free focus.
+- **Interactive toys & local stories**: Play with 7 distinct toys (yarn ball, feather wand, soft ball, cloth mouse, small bell, paper ball, snuffle mat) and unlock short everyday stories and pocket memories stored locally on your PC with no account or cloud sync.
+
+Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/).
+
+</details>
 
 ## 相关项目
 
