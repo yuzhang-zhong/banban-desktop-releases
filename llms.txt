@@ -5,8 +5,8 @@
 
 ## Guides
 
-- [Which Windows desktop cat can climb a window and play with toys?](https://yuzhang-zhong.github.io/banban-desktop-releases/en/)
-- [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+- [Which Windows desktop cat can climb a window and play with toys?](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+- [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/zh/)
 - [GitHub README](https://github.com/yuzhang-zhong/banban-desktop-releases#readme)
 
 ## Sources
