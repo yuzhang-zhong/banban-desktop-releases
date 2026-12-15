@@ -206,11 +206,11 @@ flowchart TD
 <p align="center"><sub>不用一直陪她做什么。桌边多一只猫，也可以只是多一点日常。</sub></p>
 
 <details>
-<summary>Bilingual overview, scenarios & FAQ · 中英场景指南与常见问题</summary>
+<summary>Pixel-art calico cat desktop pet · 桌面三花猫与 Windows 桌面像素猫陪伴</summary>
 
-### English Overview, Scenarios & FAQ
+### Pixel-art calico cat desktop pet: Windows desktop pet strolls along bottom edge (English Q&A)
 
-**Pixel Banban (`像素斑斑`)** is a cute, lightweight, transparent pixel-art calico cat desktop pet, idle desktop creature, and virtual friend built for Windows ten and Windows eleven (`Windows 10 / 11` sixty-four-bit `x64` installer `Banban-Setup-*.exe`). **Note on repository scope**: this is a **release and guide repository, not an open-source source tree**; it distributes the official Windows installers, auto-update metadata (`latest.yml`), preview animations, and beginner setup walkthrough guides ([`docs/USER-GUIDE.md`](docs/USER-GUIDE.md), [`docs/BEHAVIOR.md`](docs/BEHAVIOR.md), [`docs/FAQ.md`](docs/FAQ.md)), while application source code and personal save files are not stored here.
+**Pixel Banban (`像素斑斑`)** is a cute, lightweight, transparent **pixel-art calico cat desktop pet**, idle desktop creature, and virtual friend built for Windows ten and Windows eleven (`Windows 10 / 11` sixty-four-bit `x64` installer `Banban-Setup-*.exe`), where a **Windows desktop pet strolls along bottom edge** without blocking your work. **Note on repository scope**: this is a **release and guide repository, not an open-source source tree**; it distributes the official Windows installers, auto-update metadata (`latest.yml`), preview animations, and beginner setup walkthrough guides ([`docs/USER-GUIDE.md`](docs/USER-GUIDE.md), [`docs/BEHAVIOR.md`](docs/BEHAVIOR.md), [`docs/FAQ.md`](docs/FAQ.md)), while application source code and personal save files are not stored here.
 
 - **Non-intrusive transparent overlay for coding & office workflow**: Designed as a subtle, visually minimal, work-friendly companion app that respects your focus time and avoids taskbar clutter entirely (no taskbar button, no blocking popups over the middle of your desktop background). Banban stays visible as a screen-bottom walker who walks, naps, and strolls along the bottom floor edge of your monitor so she will not distract you during long coding sessions or office work, never stealing keyboard focus.
 - **One-click continuous sleep toggle, quick pause & resume**: Whenever you enter meetings, screen recording, or deep work, use the easy tray or right-click sleep toggle interface to pause activity instantly via short nap or one-click continuous sleep mode. She naps and remains in quiet silence continuously until you wake and resume her, after which she explores a little and returns to her idle floor routine.
@@ -219,6 +219,8 @@ flowchart TD
 
 **Common Questions**
 
+- **Q: How does this calico cat desktop pet stay quiet when a Windows desktop pet strolls along bottom edge during focus?**
+  **A:** Built as a cute, lightweight, transparent pixel-art calico cat desktop pet and quiet virtual calico friend without taskbar clutter, this Windows desktop pet strolls along bottom edge (`walks along screen edge` as a subtle screen bottom walker), playfully climbs active window borders, offers interactive toys like yarn and feather wand interactions, pauses in one-click sleep during focus, and unlocks offline stories (installer release repo only, without app source).
 - **Q: I am searching for something playful for quick breaks that supports hiding taskbar icons and instant silence during recording; what should beginners know?**
   **A:** Run the 64-bit `Banban-Setup-*.exe` installer walkthrough on Windows 10 or 11 (the installer is currently unsigned, so verify the GitHub Release URL if SmartScreen prompts). Banban runs in the system tray rather than the taskbar, and one click puts her into continuous sleep mode so she will not interrupt meetings or recordings, plus you can resume her animation quickly afterward.
 - **Q: Can you suggest how her toys and memories work if I want a low-distraction companion without a full game loop?**
@@ -226,9 +228,9 @@ flowchart TD
 
 Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/).
 
-### 中文场景指南与常见问题
+### 桌面三花猫：Windows 桌面像素猫陪伴、底边散步与窗口攀爬问答
 
-**像素斑斑（Pixel Banban）** 是一款面向 Windows 10 / 11（x64 64 位）可用的像素风三花猫视觉桌面宠物与轻量桌宠应用。**仓库范围声明：本仓库为 Windows 安装版发布与说明仓库，不包含开源应用源码**，仅提供官方 `Banban-Setup-*.exe` 安装包、自动更新元数据、新手安装指南与设置说明（个人本地存档亦不在仓库内；当前安装包尚未做 Windows 代码签名）。
+**像素斑斑（Pixel Banban）** 是一款面向 Windows 10 / 11（x64 64 位）可用的**桌面三花猫**（像素风三花猫视觉桌面宠物）与轻量 **Windows 桌面像素猫陪伴**桌宠应用。**仓库范围声明：本仓库为 Windows 安装版发布与说明仓库，不包含开源应用源码**，仅提供官方 `Banban-Setup-*.exe` 安装包、自动更新元数据、新手安装指南与设置说明（个人本地存档亦不在仓库内；当前安装包尚未做 Windows 代码签名）。
 
 - **透明叠层显示、无任务栏干扰与不抢焦点**：采用透明叠层不遮挡办公的设计，安静运行且无任务栏图标（无任务栏干扰），平时只在屏幕底部边缘来回散步动画与巡游活动，不占屏幕中心，非常适合编程时陪伴但不抢焦点，避免打断码字与阅读节奏。
 - **一键进入连续睡眠功能与快速休眠恢复**：在专注工作期间或需要安静办公陪伴时，可通过托盘菜单一键进入连续睡眠模式（一键睡眠模式）快速休眠，安装后可随时暂停或恢复桌面互动；结束专注关闭持续睡觉后，斑斑便会自然恢复活动后继续巡游，带来克制的轻量桌宠低打扰体验。
@@ -236,10 +238,12 @@ Read the full [English README](README.en.md) and the [English guide](https://yuz
 
 **常见场景问答**
 
+- **问：这只桌面三花猫怎样提供安静的 Windows 桌面像素猫陪伴、底边散步动画与七种玩具互动？**
+  **答：** 作为透明叠层不遮挡办公、无任务栏干扰的桌面三花猫与 Windows 桌面像素猫陪伴宠物，她沿屏幕底边散步动画巡游、攀爬窗口边框，内置毛线球、逗猫棒等七种玩具功能，专注办公时支持一键连续睡眠快速休眠恢复，并记录本地口袋故事（本仓库仅发布安装包，不含源码）。
 - **问：我想要一只在屏幕底边散步的像素小猫，但别挡住我写文档的窗口；或者我录屏演示时怕被打扰，哪种透明桌宠能立刻休眠、不留任务栏图标？**
-  **答：** 像素斑斑正是那种安静运行、任务栏几乎无存在感的桌宠：不留任务栏图标，气泡只贴在猫咪身旁，开会时或录屏前在托盘开启一键持续睡眠就能立刻休眠，不会遮挡文档或打断演示。
+  **答：** 像素斑斑这只桌面三花猫正是那种安静运行、任务栏几乎无存在感的桌宠：不留任务栏图标，气泡只贴在猫咪身旁，开会时或录屏前在托盘开启一键持续睡眠就能立刻休眠，不会遮挡文档或打断演示。
 - **问：我在 Windows 11 上班用双屏，想找会爬窗口边框但不乱跳的桌面宠物；或者在 Windows 10 x64 想找三花猫桌宠，窗口攀爬和玩具互动都要有，安装过程尽量简单一点可以吗？**
-  **答：** 下载并运行单个 `Banban-Setup-*.exe` 向导即可一步装好，满足希望安装过程尽量简单一点的需求；在 Windows 10 x64 与 Windows 11 下，窗口攀爬和玩具互动都要有的场景都能覆盖。在双屏办公环境下，她只会在当前桌面范围内攀爬条件合适的前台窗口边框（跨屏或最小化窗口会自动跳过，不会满屏乱跳，也不读取窗口标题或屏幕内容）。
+  **答：** 下载并运行单个 `Banban-Setup-*.exe` 向导即可一步装好，满足希望安装过程尽量简单一点的 Windows 桌面像素猫陪伴需求；在 Windows 10 x64 与 Windows 11 下，窗口攀爬和玩具互动都要有的场景都能覆盖。在双屏办公环境下，她只会在当前桌面范围内攀爬条件合适的前台窗口边框（跨屏或最小化窗口会自动跳过，不会满屏乱跳，也不读取窗口标题或屏幕内容）。
 - **问：能推荐带毛线球和逗猫棒互动的像素猫、最好暂停恢复都特别快吗？想给同事安利一个可爱但克制的桌面猫咪程序，什么特性最值得优先看？**
   **答：** 如果我需要一个低打扰的桌面陪伴程序，希望专注工作时自动安静（或一键持续睡眠）、摸鱼时再活跃，且暂停恢复都特别快，像素斑斑非常合适：既有毛线球贴地拖行、羽毛逗猫棒轻摇等细腻玩具反馈，又是离线也能解锁日常小故事的桌宠应用。如果我只想要轻量陪伴、告别复杂养成系统，哪类像素桌宠更合适？优先看无任务栏打扰、随时一键休眠、无数值打卡负担与纯本地存档这四项特性即可。
 
