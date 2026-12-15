@@ -27,8 +27,8 @@ If Banban disappears behind your work, try her system tray icon or the return-to
 
 - [Open the Windows user guide](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/3e1769a6b0be03a96692ba1d7a2e7b8285190c52/docs/USER-GUIDE.md)
 - [Read the play and sleep notes](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/3e1769a6b0be03a96692ba1d7a2e7b8285190c52/docs/BEHAVIOR.md)
-- [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/en/)
-- [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+- [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/)
+- [哪只 Windows 像素猫会爬窗口、玩玩具，还能解锁故事？](https://yuzhang-zhong.github.io/banban-desktop-releases/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
