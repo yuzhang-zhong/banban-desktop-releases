@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/hero.png" alt="像素斑斑，一只猫，把日常过成小故事。三花斑斑与她的小玩具。" width="100%">
+  <a href="media/hero.png"><img src="media/hero.png" alt="像素斑斑，一只猫，把日常过成小故事。三花斑斑与她的小玩具。" width="610"></a>
 </p>
 
 <p align="center">
@@ -78,14 +78,14 @@
 
 斑斑沿着桌面底边慢慢溜达，时不时停下来东张西望、理理毛，再找块角落打盹。你可以把她轻轻挪到一边，也可以掏出玩具试探她今天赏不赏脸。她只在身旁冒出小气泡，没有故事的时候不会占着一大块窗口。
 
-<p align="center"><img src="media/daily-motion.gif" alt="真实运行演示：斑斑从日常动作过渡到桌边散步。" width="720"></p>
+<p align="center"><a href="media/daily-motion.gif"><img src="media/daily-motion.gif" alt="真实运行演示：斑斑从日常动作过渡到桌边散步。" width="350"></a></p>
 
 | 陪伴的分寸 | 猫的小脾气 | 慢慢发生的故事 |
 | --- | --- | --- |
 | 透明桌宠，主窗口不占任务栏，菜单贴在猫旁边。 | 会注意、犹豫、扑过去，也可能只是看一眼。 | 新偶遇默认间隔 3 小时，也可调成 1 小时或 30 分钟。 |
 | 需要专注工作时，可以让她一直睡着。 | 精力、困意、亲密度和最近互动都会影响反应。 | 故事可以先收起来回头接着读，记忆只留在本机。 |
 
-<p align="center"><img src="media/sprite-gallery.png" alt="0.7.38 真实角色素材：散步、观察、伸展、理毛、玩耍与睡眠中的三花斑斑。" width="100%"></p>
+<p align="center"><a href="media/sprite-gallery.png"><img src="media/sprite-gallery.png" alt="0.7.38 真实角色素材：散步、观察、伸展、理毛、玩耍与睡眠中的三花斑斑。" width="512"></a></p>
 
 > 动图与剧情截图录自隔离演示环境，不含个人桌面或存档。封面、姿态图与玩具图采用 **0.7.38** 游戏真实素材排版，最新玩法与修正以[发布记录](https://github.com/yuzhang-zhong/banban-desktop-releases/releases)为准；展示图里的纯色背景与说明文字不是桌宠界面的一部分。
 
@@ -99,8 +99,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="media/toy-motion.gif" alt="真实运行演示：操作玩具后，斑斑观察并靠近回应。" width="100%"></td>
-    <td width="50%"><img src="media/sleep-motion.gif" alt="真实运行演示：睡着的斑斑保持呼吸小动作，被轻轻挪动。" width="100%"></td>
+    <td width="50%"><a href="media/toy-motion.gif"><img src="media/toy-motion.gif" alt="真实运行演示：操作玩具后，斑斑观察并靠近回应。" width="350"></a></td>
+    <td width="50%"><a href="media/sleep-motion.gif"><img src="media/sleep-motion.gif" alt="真实运行演示：睡着的斑斑保持呼吸小动作，被轻轻挪动。" width="350"></a></td>
   </tr>
   <tr>
     <td><strong>玩一会儿</strong><br>先盯住物体，再靠近、触碰和回应，不保证每次都会乖乖叼回来。</td>
@@ -108,7 +108,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="media/toy-guide.png" alt="七种玩具与四类操作：软球、纸团、布老鼠可投掷；毛线可贴地拖；羽毛和铃铛可轻摇；嗅闻垫可以放在旁边。" width="100%"></p>
+<p align="center"><a href="media/toy-guide.png"><img src="media/toy-guide.png" alt="七种玩具与四类操作：软球、纸团、布老鼠可投掷；毛线可贴地拖；羽毛和铃铛可轻摇；嗅闻垫可以放在旁边。" width="474"></a></p>
 
 | 玩具 | 你的动作 | 她可能怎样回应 |
 | --- | --- | --- |
@@ -134,7 +134,7 @@
 
 右键可以查看已到点的偶遇，或继续读之前收起的故事，但不会跳过新偶遇的等待间隔；同一场偶遇里的后续对话和选项则可以接着往下看。
 
-<p align="center"><img src="media/story-preview.png" alt="银杏叶剧情演示的四个选择：轻按一下再松开、跟着叶子转圈、闻闻叶面和叶柄、转头看看别处。" width="500"></p>
+<p align="center"><a href="media/story-preview.png"><img src="media/story-preview.png" alt="银杏叶剧情演示的四个选择：轻按一下再松开、跟着叶子转圈、闻闻叶面和叶柄、转头看看别处。" width="415"></a></p>
 
 比如一片银杏叶飘到爪边。你选「轻按一下，再松开」，她就先端详、轻轻一碰，再缩回爪子：
 

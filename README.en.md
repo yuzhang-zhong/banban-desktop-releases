@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/hero.png" alt="Pixel Banban, a cat who turns everyday moments into little stories. Calico Banban and her little toys." width="100%">
+  <a href="media/hero.png"><img src="media/hero.png" alt="Pixel Banban, a cat who turns everyday moments into little stories. Calico Banban and her little toys." width="610"></a>
 </p>
 
 <p align="center">
@@ -89,14 +89,14 @@ This repository hosts Pixel Banban's Windows installers, update metadata, guides
 
 Banban strolls along the bottom of your screen, pauses to look around or groom herself, and curls up for a nap. Move her aside whenever you need the space, or pull out a toy to see if she feels like playing. Small thought bubbles stay right beside her, with no big window hanging open between stories.
 
-<p align="center"><img src="media/daily-motion.gif" alt="Actual running demo: Banban moves from her everyday actions into a walk along the desktop's edge." width="720"></p>
+<p align="center"><a href="media/daily-motion.gif"><img src="media/daily-motion.gif" alt="Actual running demo: Banban moves from her everyday actions into a walk along the desktop's edge." width="350"></a></p>
 
 | Company at your own pace | A cat's little moods | Stories that take their time |
 | --- | --- | --- |
 | Transparent pet with no taskbar button; menus open beside her. | She may watch, hesitate, give chase, or only glance over. | New encounters arrive every 3 hours by default, adjustable to 1 hour or 30 minutes. |
 | Turn on continuous sleep whenever you need quiet focus. | Energy, sleepiness, closeness, and recent play shape her mood. | Tuck a story away and pick it up later; memories stay on your PC. |
 
-<p align="center"><img src="media/sprite-gallery.png" alt="Actual 0.7.38 character assets: calico Banban walking, watching, stretching, grooming, playing, and sleeping." width="100%"></p>
+<p align="center"><a href="media/sprite-gallery.png"><img src="media/sprite-gallery.png" alt="Actual 0.7.38 character assets: calico Banban walking, watching, stretching, grooming, playing, and sleeping." width="512"></a></p>
 
 > The GIFs and story frames come from an isolated demo with no personal desktop or save files. Cover, sprite gallery, and toy guide use real **0.7.38** assets; check the [release history](https://github.com/yuzhang-zhong/banban-desktop-releases/releases) for newer fixes. The preview backgrounds and callout labels are not part of the app.
 
@@ -114,8 +114,8 @@ Select a toy and it lands at the desktop edge ready for you to handle. You can j
 
 <table>
   <tr>
-    <td width="50%"><img src="media/toy-motion.gif" alt="Actual running demo: after a toy is moved, Banban watches and comes closer to respond." width="100%"></td>
-    <td width="50%"><img src="media/sleep-motion.gif" alt="Actual running demo: sleeping Banban keeps breathing gently as she is moved with care." width="100%"></td>
+    <td width="50%"><a href="media/toy-motion.gif"><img src="media/toy-motion.gif" alt="Actual running demo: after a toy is moved, Banban watches and comes closer to respond." width="350"></a></td>
+    <td width="50%"><a href="media/sleep-motion.gif"><img src="media/sleep-motion.gif" alt="Actual running demo: sleeping Banban keeps breathing gently as she is moved with care." width="350"></a></td>
   </tr>
   <tr>
     <td><strong>Play for a little while</strong><br>She spots the toy first, then walks over, makes contact, and reacts. No promise she brings it back every time.</td>
@@ -123,7 +123,7 @@ Select a toy and it lands at the desktop edge ready for you to handle. You can j
   </tr>
 </table>
 
-<p align="center"><img src="media/toy-guide.png" alt="Seven toys and four kinds of interaction: toss the soft ball, paper ball, or cloth mouse; drag yarn along the ground; gently shake the feather or bell; set the snuffle mat nearby." width="100%"></p>
+<p align="center"><a href="media/toy-guide.png"><img src="media/toy-guide.png" alt="Seven toys and four kinds of interaction: toss the soft ball, paper ball, or cloth mouse; drag yarn along the ground; gently shake the feather or bell; set the snuffle mat nearby." width="474"></a></p>
 
 | Toy | What you do | How she might respond |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ Encounters pace themselves with real waiting time: **3 hours** by default, or **
 
 Right-click to open a due encounter or resume a story you set aside. That never skips the cooldown for a brand-new encounter, while choices within the same story continue immediately.
 
-<p align="center"><img src="media/story-preview.png" alt="Four choices in the ginkgo-leaf story demo: press gently and let go, follow the leaf in circles, sniff the leaf and its stem, or turn to look elsewhere." width="500"></p>
+<p align="center"><a href="media/story-preview.png"><img src="media/story-preview.png" alt="Four choices in the ginkgo-leaf story demo: press gently and let go, follow the leaf in circles, sniff the leaf and its stem, or turn to look elsewhere." width="415"></a></p>
 
 Suppose a ginkgo leaf settles by her paw. Pick "轻按一下，再松开" (Press gently, then let go), and she studies it, taps lightly, and pulls her paw back:
 
