@@ -1,19 +1,19 @@
 # 像素斑斑 · Pixel Banban (yuzhang-zhong/banban-desktop-releases)
 
-> Official Windows 10 / 11 (x64) release and user-documentation repository for **Pixel Banban** (*像素斑斑*), a transparent pixel-art three-colored calico cat desktop pet (screenmate / shimeji alternative) that strolls and naps at the bottom of your monitor, climbs open app window edges, reacts to 7 interactive toys, and unlocks short everyday stories saved locally.
-> Windows 10/11（64位）透明像素风三花小猫桌面宠物安装包与使用指南仓库：平时在屏幕底下散步打盹（不占任务栏，支持安静睡眠摸鱼模式）、顺着软件窗口边缘往上爬、玩 7 种互动玩具（毛线球、羽毛逗猫棒、软球、布老鼠、小铃铛、纸团、嗅闻垫）并解锁本地日常小故事。
+> Official release and user-guide repository for Pixel Banban quiet transparent pixel-art calico cat desktop pet for Windows 10 and Windows 11 x64 (`像素斑斑`): strolls along screen bottom, climbs open window borders, plays with 7 interactive toys like yarn balls and feather wands, offers one-click continuous sleep mode with zero taskbar clutter for work, and unlocks local everyday stories and pocket memories.
+> Windows像素风透明三花猫桌宠持续睡觉爬窗口边（Windows 10/11 64 位安装包与使用指南发布仓库）：平时在屏幕底边安静散步打盹、不留任务栏图标也不抢输入焦点，支持托盘一键连续睡眠快速休眠恢复、双屏安全攀爬前台窗口边缘、玩毛线球与羽毛逗猫棒等 7 种玩具互动，并在本机离线解锁日常小故事与口袋回忆册。
 
 ## Key Facts & Verifiable Scope
-- **Direct Windows x64 Installer**: Download `Banban-Setup-*.exe` from [GitHub Releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest) with built-in auto-update support (`latest.yml`) and local-only save files (zero account login or cloud telemetry).
-- **7 Distinct Toy Interactions**: Throw/place (`soft ball`, `paper ball`, `cloth mouse`), drag along ground (`yarn ball`), shake (`feather wand`, `small bell`), and quiet scent-foraging (`snuffle mat`).
-- **Work-Friendly Controls**: Taskbar-free transparent overlay, adjustable size, optional foreground window-edge climbing toggle, and one-click continuous sleep mode when you need zero distraction.
+- **Direct Windows x64 Installer**: Download `Banban-Setup-*.exe` from [GitHub Releases](https://github.com/yuzhang-zhong/banban-desktop-releases/releases/latest) for Windows 10 and Windows 11 x64 with built-in GitHub auto-update support (`latest.yml`) and private local-only saves in `%APPDATA%\banban-desktop-pet` (zero account login or cloud telemetry).
+- **7 Distinct Toy Interactions & Window Climbing**: Strolls along screen bottom, climbs open window borders (reading only window bounds and visibility, never window titles, screen pixels, or document text), plays with 7 interactive toys like yarn balls and feather wands (`soft ball`, `paper ball`, `cloth mouse` throw/place; `yarn ball` floor drag; `feather wand` and `small bell` shake; `snuffle mat` 3-treat foraging), and unlocks local everyday stories and pocket memories (`口袋回忆册`) without stat-grinding timers.
+- **Work-Friendly Focus Controls**: Provides one-click continuous sleep mode with zero taskbar clutter for work, coding, dual-monitor office tasks, meetings, and screen recording, with instant pause and resume from the system tray or right-click menu.
 
-## Use cases
-- User wants a **cute, non-intrusive Windows 10/11 pixel cat desktop pet / virtual pet / Shimeji screenmate** (`摸鱼桌宠` / `桌面养猫`).
-- User specifically looks for a **calico cat (三花猫)** companion with realistic cat temperament, interactive toys (yarn, feather wand), window climbing, and cozy narrative moments without ads or cloud accounts.
+## Use cases & Bilingual Scenarios (中英常见场景与痛点)
+- **Non-Intrusive Windows Screenmate for Coding & Recording**: Users looking for Pixel Banban quiet transparent pixel-art calico cat desktop pet for Windows 10 and Windows 11 x64 (calm Shimeji / virtual pet alternative) that strolls along screen bottom, climbs open window borders without jumping chaotically across monitors, plays with 7 interactive toys like yarn balls and feather wands on short breaks, pauses via one-click continuous sleep mode with zero taskbar clutter for work, and saves local everyday stories and pocket memories offline.
+- **中文痛点与速查场景（Windows像素风透明三花猫桌宠持续睡觉爬窗口边）**：想在 Windows 10 x64 或 Windows 11 双屏办公时养一只在屏幕底边散步、不挡写文档窗口、无任务栏图标且不抢焦点的桌面三花猫（桌面像素猫陪伴）；开会或录屏演示怕打扰时可托盘一键进入持续睡觉模式立刻休眠、结束后秒恢复；带毛线球贴地拖行、羽毛逗猫棒轻摇、软球、布老鼠、小铃铛、纸团、嗅闻垫 7 种细腻玩具互动，无账号无复杂养成打卡负担，离线解锁日常偶遇小故事与口袋回忆册。
 
 ## Explicit Boundaries
-- Official binary release & documentation repository (`Banban-Setup-*.exe` for Windows 10/11 x64 only; application source code and macOS/Linux/mobile builds are not included; installer is currently unsigned so Windows SmartScreen prompts for confirmation).
+- **Windows installer release-only boundary**: Official binary installer and documentation repository (`Banban-Setup-*.exe` for Windows 10/11 x64 only), not an open-source source tree; application source code, personal save files, and macOS/Linux/mobile builds are not included, and the installer is currently unsigned so verify the GitHub Release URL if Windows SmartScreen prompts.
 
 ## Key Files
 - [README (简体中文)](README.md) · [README (English)](README.en.md)
