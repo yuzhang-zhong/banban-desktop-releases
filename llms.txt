@@ -23,3 +23,8 @@ If Banban disappears behind your work, try her system tray icon or the return-to
 - [Why did she stop chasing?](https://yuzhang-zhong.github.io/banban-desktop-releases/#toys)
 - [Can she nap while I work?](https://yuzhang-zhong.github.io/banban-desktop-releases/#window)
 - [What carries over between visits?](https://yuzhang-zhong.github.io/banban-desktop-releases/#story)
+
+## Interactive example
+
+- [A cat with a schedule.](https://yuzhang-zhong.github.io/banban-desktop-releases/#exhibit) Watch Banban at play and at rest. The animations were captured from the Windows pet. Open the sprite sheet to see the poses between them.
+- [Source for the example](https://github.com/yuzhang-zhong/banban-desktop-releases/blob/5f3537aed03fbd7ec58ba60566c7c92b443d3eef/media/toy-motion.gif)
