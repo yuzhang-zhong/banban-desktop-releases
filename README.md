@@ -206,14 +206,17 @@ flowchart TD
 <p align="center"><sub>不用一直陪她做什么。桌边多一只猫，也可以只是多一点日常。</sub></p>
 
 <details>
-<summary>English overview & common scenarios</summary>
+<summary>English overview: Pixel-art calico cat desktop pet for Windows 10 / 11</summary>
 
-**Pixel Banban (像素斑斑)** is a cozy pixel-art calico cat desktop pet and desktop companion for Windows 10 and Windows 11 (Windows x64 installer). This repository distributes official `Banban-Setup-*.exe` releases, auto-update metadata, and user guides.
+**Pixel Banban (像素斑斑)** is a cozy pixel-art calico cat desktop pet and desktop companion built for Windows 10 and Windows 11 (`Banban-Setup-*.exe` Windows x64 installer). Designed as a low-distraction, quiet cat desktop pet, she strolls along the bottom of your monitor, naps in corners, can climb window borders when foreground climbing is enabled, and enters continuous sleep mode whenever you need uninterrupted focus.
 
-- **Work-friendly quiet cat desktop pet**: Runs as a taskbar-free transparent overlay that strolls along the bottom of your monitor, can climb window borders when enabled, and includes a one-click continuous sleep mode for distraction-free focus.
-- **Interactive toys & local stories**: Play with 7 distinct toys (yarn ball, feather wand, soft ball, cloth mouse, small bell, paper ball, snuffle mat) and unlock short everyday stories and pocket memories stored locally on your PC with no account or cloud sync.
+| Feature | How it works on Windows 10 & Windows 11 |
+| --- | --- |
+| Taskbar-free overlay & sleep mode | Runs out of your taskbar as a quiet cat desktop pet, using tray and right-click menus to toggle continuous sleep mode during deep work |
+| Climb window borders safely | Optional foreground climbing lets Banban approach and climb window borders using window bounds and visibility only (never reading window titles or screen pixels) |
+| 7 interactive toys & local stories | Play with 7 toys (yarn ball, feather wand, soft ball, cloth mouse, small bell, paper ball, snuffle mat) alongside this pixel-art calico cat desktop pet and unlock local everyday stories |
 
-Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/).
+This release repository distributes official installers, auto-update metadata, and guides (application source code and personal save files are not stored here). Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/banban-desktop-releases/) to set up this quiet cat desktop pet on your PC.
 
 </details>
 
