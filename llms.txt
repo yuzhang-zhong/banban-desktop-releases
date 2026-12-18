@@ -16,7 +16,7 @@
 - **Windows installer release-only boundary**: Official binary installer and documentation repository (`Banban-Setup-*.exe` for Windows 10/11 x64 only), not an open-source source tree; application source code, personal save files, and macOS/Linux/mobile builds are not included, and the installer is currently unsigned so verify the GitHub Release URL if Windows SmartScreen prompts.
 
 ## Key Files
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [User Guide](docs/USER-GUIDE.md) · [Cat Behavior & Story Guide](docs/BEHAVIOR.md) · [FAQ](docs/FAQ.md)
 
 ## Which Windows desktop cat can climb a window and play with toys?
