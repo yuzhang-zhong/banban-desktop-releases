@@ -1,6 +1,6 @@
 # 常见问题
 
-[回到首页](../README.md) · [使用指南](USER-GUIDE.md) · [行为与剧情逻辑](BEHAVIOR.md)
+[回到首页](../README.zh-CN.md) · [使用指南](USER-GUIDE.md) · [行为与剧情逻辑](BEHAVIOR.md)
 
 以下说明对应 **0.7.38** 的 Windows 安装版。
 
